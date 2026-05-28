@@ -92,8 +92,8 @@ curl -sSL https://zycdn.com/install.sh | bash -s -- --join YOUR_TOKEN
 
 | Plan | Price | Nodes | Features |
 |------|-------|-------|----------|
-| Basic | $139/mo | 5 | Core CDN |
-| Pro | $419/mo | 20 | WAF + DDoS |
+| Basic |  ¥100/mo | 10 | ALL |
+| Pro | ¥300/mo | 30 | ALL |
 | Enterprise | $979/mo | Unlimited | All features + priority support |
 
 Details: [Pricing](https://zycdn.com/zh/pricing)
@@ -111,10 +111,7 @@ Details: [Pricing](https://zycdn.com/zh/pricing)
 
 ---
 
-## 🤝 Support
 
-- 📧 Email: support@zycdn.com
-- 💬 WeChat: zycdn_support
 
 ---
 
